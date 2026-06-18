@@ -1,0 +1,297 @@
+order_id,customer_name,age,city,category,quantity,unit_price,discount_pct,payment_mode,order_date,total_price,month,month_num,age_group
+1001,Customer_0,56.0,Pune,Books,4.0,889.92,3.0,Card,2024-01-01,3452.89,January,1,46-60
+1002,Customer_1,46.0,Chennai,Books,1.0,3251.9,7.7,Net Banking,2024-01-02,3001.5,January,1,46-60
+1003,Customer_2,32.0,Chennai,Groceries,5.0,1971.93,21.8,Cash,2024-01-03,7710.25,January,1,31-45
+1004,Customer_3,60.0,Pune,Clothing,4.0,1185.5,17.8,Net Banking,2024-01-04,3897.92,January,1,46-60
+1005,Customer_4,25.0,Delhi,Groceries,8.0,1366.39,3.1,Net Banking,2024-01-05,10592.26,January,1,18-30
+1007,Customer_6,56.0,Mumbai,Clothing,7.0,1336.75,23.7,Net Banking,2024-01-07,7139.58,January,1,46-60
+1008,Customer_7,36.0,Mumbai,Electronics,3.0,2293.54,0.7,Net Banking,2024-01-08,6832.46,January,1,31-45
+1009,Customer_8,40.0,Pune,Electronics,1.0,209.96,19.5,Net Banking,2024-01-09,169.02,January,1,31-45
+1010,Customer_9,28.0,Chennai,Groceries,1.0,1434.83,23.1,Card,2024-01-10,1103.38,January,1,18-30
+1011,Customer_10,28.0,Pune,Electronics,3.0,2085.47,11.2,Card,2024-01-11,5555.69,January,1,18-30
+1012,Customer_11,41.0,Pune,Groceries,6.0,3033.77,2.1,Cash,2024-01-12,17820.36,January,1,31-45
+1013,Customer_12,53.0,Hyderabad,Groceries,7.0,1391.24,2.3,Cash,2024-01-13,9514.69,January,1,46-60
+1014,Customer_13,57.0,Chennai,Groceries,6.0,709.27,3.1,Net Banking,2024-01-14,4123.7,January,1,46-60
+1015,Customer_14,41.0,Hyderabad,Electronics,6.0,427.19,25.2,Card,2024-01-15,1917.23,January,1,31-45
+1017,Customer_16,39.0,Chennai,Electronics,5.0,2112.36,3.7,Net Banking,2024-01-17,10171.01,January,1,31-45
+1018,Customer_17,19.0,Chennai,Groceries,6.0,2926.75,7.1,Cash,2024-01-18,16313.7,January,1,18-30
+1019,Customer_18,41.0,Chennai,Furniture,8.0,4599.92,5.0,Card,2024-01-19,34959.39,January,1,31-45
+1020,Customer_19,61.0,Mumbai,Electronics,2.0,459.6,5.6,Cash,2024-01-20,867.72,January,1,60+
+1021,Customer_20,47.0,Mumbai,Clothing,5.0,4389.47,25.1,Net Banking,2024-01-21,16438.57,January,1,46-60
+1022,Customer_21,55.0,Hyderabad,Clothing,1.0,2780.36,10.0,Card,2024-01-22,2502.32,January,1,46-60
+1023,Customer_22,19.0,Hyderabad,Clothing,1.0,865.93,9.3,Net Banking,2024-01-23,785.4,January,1,18-30
+1024,Customer_23,38.0,Chennai,Books,5.0,2085.71,6.8,Upi,2024-01-24,9719.41,January,1,31-45
+1025,Customer_24,50.0,Hyderabad,Groceries,3.0,3899.13,18.2,Net Banking,2024-01-25,9568.47,January,1,46-60
+1027,Customer_26,39.0,Pune,Groceries,3.0,4927.17,22.3,Net Banking,2024-01-27,11485.23,January,1,31-45
+1028,Customer_27,61.0,Pune,Clothing,1.0,1914.86,6.2,Card,2024-01-28,1796.14,January,1,60+
+1029,Customer_28,42.0,Pune,Furniture,5.0,3760.41,23.6,Net Banking,2024-01-29,14364.77,January,1,31-45
+1030,Customer_29,44.0,Hyderabad,Groceries,5.0,1995.3,18.1,Net Banking,2024-01-30,8170.75,January,1,31-45
+1031,Customer_30,59.0,Bangalore,Clothing,6.0,4154.36,3.4,Cash,2024-01-31,24078.67,January,1,46-60
+1032,Customer_31,45.0,Mumbai,Electronics,3.0,2866.95,12.4,Card,2024-02-01,7534.34,February,2,31-45
+1033,Customer_32,33.0,Bangalore,Groceries,9.0,364.38,25.9,Upi,2024-02-02,2430.05,February,2,31-45
+1034,Customer_33,32.0,Hyderabad,Books,5.0,232.27,27.7,Net Banking,2024-02-03,839.66,February,2,31-45
+1035,Customer_34,64.0,Delhi,Electronics,8.0,712.57,14.0,Card,2024-02-04,4902.48,February,2,60+
+1037,Customer_36,20.0,Kolkata,Books,5.0,423.03,27.6,Net Banking,2024-02-06,1531.37,February,2,18-30
+1038,Customer_37,54.0,Chennai,Electronics,3.0,3473.99,17.6,Cash,2024-02-07,8587.7,February,2,46-60
+1039,Customer_38,24.0,Kolkata,Electronics,1.0,2695.01,1.0,Upi,2024-02-08,2668.06,February,2,18-30
+1040,Customer_39,38.0,Kolkata,Clothing,4.0,3762.06,27.4,Card,2024-02-09,10925.02,February,2,31-45
+1041,Customer_40,26.0,Mumbai,Clothing,5.0,4570.17,7.4,Upi,2024-02-10,21159.89,February,2,18-30
+1042,Customer_41,42.0,Pune,Groceries,7.0,2946.49,17.3,Upi,2024-02-11,17057.23,February,2,31-45
+1043,Customer_42,42.0,Bangalore,Groceries,1.0,3644.3,5.0,Upi,2024-02-12,3462.08,February,2,31-45
+1044,Customer_43,21.0,Delhi,Groceries,3.0,3797.55,1.0,Cash,2024-02-13,11278.72,February,2,18-30
+1045,Customer_44,42.0,Delhi,Clothing,2.0,1920.36,9.3,Card,2024-02-14,3483.53,February,2,31-45
+1046,Customer_45,31.0,Mumbai,Groceries,9.0,1243.37,23.4,Card,2024-02-15,8571.79,February,2,31-45
+1047,Customer_46,26.0,Mumbai,Electronics,6.0,1064.97,8.3,Card,2024-02-16,5859.46,February,2,18-30
+1048,Customer_47,43.0,Kolkata,Clothing,3.0,1294.64,6.6,Net Banking,2024-02-17,3627.58,February,2,31-45
+1049,Customer_48,19.0,Delhi,Groceries,8.0,1409.92,6.4,Card,2024-02-18,10557.48,February,2,18-30
+1050,Customer_49,37.0,Chennai,Electronics,8.0,1075.78,15.5,Card,2024-02-19,7272.27,February,2,31-45
+1051,Customer_50,42.0,Chennai,Groceries,2.0,4397.19,29.3,Cash,2024-02-20,6217.63,February,2,31-45
+1052,Customer_51,64.0,Bangalore,Furniture,6.0,3797.15,13.8,Net Banking,2024-02-21,19638.86,February,2,60+
+1053,Customer_52,24.0,Chennai,Groceries,5.0,282.14,16.7,Net Banking,2024-02-22,1175.11,February,2,18-30
+1054,Customer_53,61.0,Delhi,Furniture,2.0,1379.93,0.0,Upi,2024-02-23,2759.86,February,2,60+
+1055,Customer_54,25.0,Kolkata,Groceries,2.0,159.81,0.0,Net Banking,2024-02-24,319.62,February,2,18-30
+1056,Customer_55,64.0,Delhi,Books,1.0,2515.92,5.5,Net Banking,2024-02-25,2377.54,February,2,60+
+1057,Customer_56,52.0,Hyderabad,Groceries,8.0,2407.24,9.0,Cash,2024-02-26,17524.71,February,2,46-60
+1058,Customer_57,31.0,Delhi,Clothing,1.0,4165.29,9.3,Card,2024-02-27,3777.92,February,2,31-45
+1059,Customer_58,34.0,Kolkata,Clothing,5.0,1573.5,11.9,Net Banking,2024-02-28,6931.27,February,2,31-45
+1060,Customer_59,53.0,Chennai,Furniture,6.0,4091.11,12.8,Net Banking,2024-02-29,21404.69,February,2,46-60
+1061,Customer_60,57.0,Unknown,Clothing,7.0,4841.47,24.0,Cash,2024-03-01,25756.62,March,3,46-60
+1062,Customer_61,21.0,Bangalore,Electronics,7.0,487.62,10.5,Net Banking,2024-03-02,3054.94,March,3,18-30
+1063,Customer_62,19.0,Hyderabad,Books,3.0,3969.5,14.0,Net Banking,2024-03-03,10241.31,March,3,18-30
+1064,Customer_63,23.0,Chennai,Books,2.0,2970.28,18.7,Cash,2024-03-04,4829.68,March,3,18-30
+1065,Customer_64,59.0,Bangalore,Electronics,9.0,2426.23,11.3,Upi,2024-03-05,19368.59,March,3,46-60
+1066,Customer_65,21.0,Chennai,Furniture,8.0,2131.65,25.1,Upi,2024-03-06,12772.85,March,3,18-30
+1067,Customer_66,46.0,Hyderabad,Electronics,7.0,3934.11,17.6,Net Banking,2024-03-07,22691.95,March,3,46-60
+1068,Customer_67,35.0,Delhi,Electronics,9.0,3214.84,8.8,Net Banking,2024-03-08,26387.41,March,3,31-45
+1069,Customer_68,43.0,Kolkata,Books,4.0,4034.97,21.4,Card,2024-03-09,12685.95,March,3,31-45
+1070,Customer_69,61.0,Pune,Groceries,4.0,4520.6,15.8,Net Banking,2024-03-10,15225.38,March,3,60+
+1071,Customer_70,51.0,Hyderabad,Books,1.0,3105.46,16.0,Card,2024-03-11,2608.59,March,3,46-60
+1072,Customer_71,27.0,Kolkata,Books,8.0,4903.29,14.4,Upi,2024-03-12,33577.73,March,3,18-30
+1073,Customer_72,53.0,Delhi,Clothing,3.0,3060.03,14.9,Net Banking,2024-03-13,7812.26,March,3,46-60
+1074,Customer_73,31.0,Hyderabad,Electronics,7.0,3201.39,23.0,Net Banking,2024-03-14,17255.49,March,3,31-45
+1075,Customer_74,48.0,Unknown,Books,2.0,2796.34,3.1,Cash,2024-03-15,5419.31,March,3,46-60
+1076,Customer_75,32.0,Pune,Electronics,2.0,500.46,0.0,Net Banking,2024-03-16,1000.92,March,3,31-45
+1077,Customer_76,25.0,Chennai,Clothing,7.0,3645.67,2.3,Upi,2024-03-17,24932.74,March,3,18-30
+1078,Customer_77,31.0,Chennai,Electronics,6.0,2759.86,22.6,Net Banking,2024-03-18,12816.79,March,3,31-45
+1079,Customer_78,40.0,Pune,Books,3.0,2282.01,8.2,Card,2024-03-19,6284.66,March,3,31-45
+1080,Customer_79,57.0,Mumbai,Electronics,9.0,4556.83,26.9,Net Banking,2024-03-20,29979.38,March,3,46-60
+1081,Customer_80,38.0,Kolkata,Clothing,6.0,1524.9,15.8,Card,2024-03-21,7703.79,March,3,31-45
+1082,Customer_81,33.0,Delhi,Groceries,6.0,2641.83,24.0,Cash,2024-03-22,12046.74,March,3,31-45
+1083,Customer_82,62.0,Chennai,Electronics,1.0,3503.33,29.4,Net Banking,2024-03-23,2473.35,March,3,60+
+1084,Customer_83,35.0,Kolkata,Books,4.0,3992.54,25.2,Cash,2024-03-24,11945.68,March,3,31-45
+1085,Customer_84,64.0,Mumbai,Clothing,6.0,2323.77,26.0,Cash,2024-03-25,10317.54,March,3,60+
+1086,Customer_85,41.0,Kolkata,Books,6.0,4218.35,12.2,Net Banking,2024-03-26,22222.27,March,3,31-45
+1087,Customer_86,43.0,Chennai,Books,5.0,3856.14,16.6,Card,2024-03-27,16080.1,March,3,31-45
+1088,Customer_87,42.0,Unknown,Electronics,1.0,377.87,7.6,Net Banking,2024-03-28,349.15,March,3,31-45
+1089,Customer_88,62.0,Delhi,Books,8.0,277.01,5.9,Card,2024-03-29,2085.33,March,3,60+
+1090,Customer_89,58.0,Bangalore,Electronics,5.0,3122.99,0.0,Cash,2024-03-30,15614.95,March,3,46-60
+1091,Customer_90,46.0,Pune,Groceries,5.0,1769.7,17.9,Upi,2024-03-31,7264.62,March,3,46-60
+1092,Customer_91,32.0,Kolkata,Books,7.0,1085.2,10.2,Net Banking,2024-04-01,6821.57,April,4,31-45
+1093,Customer_92,62.0,Delhi,Books,5.0,2919.27,0.0,Upi,2024-04-02,14596.35,April,4,60+
+1094,Customer_93,18.0,Mumbai,Books,5.0,1740.74,26.6,Card,2024-04-03,6388.52,April,4,
+1095,Customer_94,42.0,Delhi,Furniture,4.0,2709.45,16.7,Net Banking,2024-04-04,9027.89,April,4,31-45
+1096,Customer_95,24.0,Delhi,Furniture,5.0,2327.59,21.6,Upi,2024-04-05,9124.15,April,4,18-30
+1097,Customer_96,26.0,Mumbai,Clothing,7.0,2944.59,24.2,Upi,2024-04-06,15623.99,April,4,18-30
+1098,Customer_97,41.0,Pune,Furniture,8.0,2031.49,29.7,Net Banking,2024-04-07,11425.1,April,4,31-45
+1099,Customer_98,18.0,Delhi,Clothing,4.0,3503.45,18.1,Upi,2024-04-08,11477.3,April,4,
+1100,Customer_99,61.0,Pune,Furniture,2.0,941.33,24.2,Net Banking,2024-04-09,1427.06,April,4,60+
+1101,Customer_100,25.0,Pune,Groceries,5.0,3497.68,28.9,Upi,2024-04-10,12434.25,April,4,18-30
+1102,Customer_101,42.0,Pune,Clothing,1.0,2087.72,28.3,Cash,2024-04-11,1496.9,April,4,31-45
+1103,Customer_102,28.0,Chennai,Furniture,8.0,4377.87,4.2,Net Banking,2024-04-12,33552.0,April,4,18-30
+1104,Customer_103,34.0,Hyderabad,Groceries,3.0,2600.42,12.2,Cash,2024-04-13,6849.51,April,4,31-45
+1105,Customer_104,25.0,Pune,Furniture,7.0,4866.9,9.7,Cash,2024-04-14,30763.67,April,4,18-30
+1106,Customer_105,52.0,Mumbai,Electronics,5.0,3029.58,2.6,Upi,2024-04-15,14754.05,April,4,46-60
+1107,Customer_106,52.0,Hyderabad,Electronics,5.0,1158.05,19.0,Card,2024-04-16,4690.1,April,4,46-60
+1108,Customer_107,50.0,Pune,Groceries,7.0,4117.86,22.1,Cash,2024-04-17,22454.69,April,4,46-60
+1109,Customer_108,22.0,Mumbai,Books,9.0,1758.16,25.4,Cash,2024-04-18,11804.29,April,4,18-30
+1110,Customer_109,59.0,Mumbai,Books,5.0,1770.72,3.7,Cash,2024-04-19,8526.02,April,4,46-60
+1111,Customer_110,56.0,Bangalore,Electronics,1.0,207.43,26.3,Card,2024-04-20,152.88,April,4,46-60
+1112,Customer_111,42.0,Bangalore,Electronics,1.0,2766.14,19.3,Card,2024-04-21,2232.27,April,4,31-45
+1113,Customer_112,45.0,Delhi,Books,2.0,2695.4,21.1,Cash,2024-04-22,4253.34,April,4,31-45
+1114,Customer_113,24.0,Pune,Clothing,6.0,1812.16,27.3,Card,2024-04-23,7904.64,April,4,18-30
+1115,Customer_114,26.0,Pune,Books,9.0,4476.38,18.7,Card,2024-04-24,32753.67,April,4,18-30
+1116,Customer_115,25.0,Hyderabad,Furniture,8.0,687.3,10.1,Card,2024-04-25,4943.06,April,4,18-30
+1117,Customer_116,29.0,Mumbai,Clothing,5.0,1683.99,24.8,Net Banking,2024-04-26,6331.8,April,4,18-30
+1118,Customer_117,51.0,Pune,Furniture,1.0,1641.83,10.9,Cash,2024-04-27,1462.87,April,4,46-60
+1119,Customer_118,50.0,Delhi,Electronics,7.0,506.84,1.0,Card,2024-04-28,3512.4,April,4,46-60
+1120,Customer_119,40.0,Kolkata,Clothing,5.0,2431.67,24.9,Net Banking,2024-04-29,9130.92,April,4,31-45
+1121,Customer_120,41.0,Kolkata,Furniture,6.0,3454.53,10.4,Upi,2024-04-30,18571.55,April,4,31-45
+1122,Customer_121,54.0,Kolkata,Furniture,7.0,2582.7,23.2,Upi,2024-05-01,13884.6,May,5,46-60
+1123,Customer_122,52.0,Chennai,Clothing,3.0,827.04,0.0,Card,2024-05-02,2481.12,May,5,46-60
+1124,Customer_123,61.0,Mumbai,Groceries,3.0,1917.57,25.8,Cash,2024-05-03,4268.51,May,5,60+
+1125,Customer_124,57.0,Kolkata,Books,5.0,62.85,6.6,Card,2024-05-04,293.51,May,5,46-60
+1126,Customer_125,39.0,Chennai,Furniture,6.0,4348.09,29.2,Upi,2024-05-05,18470.69,May,5,31-45
+1127,Customer_126,42.0,Kolkata,Books,9.0,468.36,23.4,Cash,2024-05-06,3228.87,May,5,31-45
+1128,Customer_127,52.0,Unknown,Books,5.0,3006.53,3.4,Cash,2024-05-07,14521.54,May,5,46-60
+1129,Customer_128,18.0,Unknown,Electronics,1.0,4931.97,17.0,Upi,2024-05-08,4093.54,May,5,
+1130,Customer_129,52.0,Delhi,Books,4.0,2706.12,29.6,Net Banking,2024-05-09,7620.43,May,5,46-60
+1131,Customer_130,54.0,Chennai,Furniture,5.0,4624.01,14.1,Net Banking,2024-05-10,19860.12,May,5,46-60
+1132,Customer_131,64.0,Mumbai,Electronics,5.0,1218.78,5.5,Card,2024-05-11,5758.74,May,5,60+
+1133,Customer_132,31.0,Hyderabad,Clothing,7.0,3811.78,14.5,Cash,2024-05-12,22813.5,May,5,31-45
+1134,Customer_133,20.0,Pune,Furniture,4.0,2679.77,15.4,Card,2024-05-13,9068.34,May,5,18-30
+1135,Customer_134,18.0,Delhi,Electronics,1.0,3616.55,22.3,Cash,2024-05-14,2810.06,May,5,
+1136,Customer_135,22.0,Mumbai,Electronics,5.0,358.59,21.0,Upi,2024-05-15,1416.43,May,5,18-30
+1137,Customer_136,43.0,Pune,Books,7.0,781.31,12.1,Cash,2024-05-16,4807.4,May,5,31-45
+1138,Customer_137,31.0,Bangalore,Clothing,6.0,708.93,6.5,Cash,2024-05-17,3977.1,May,5,31-45
+1139,Customer_138,56.0,Bangalore,Furniture,5.0,3451.47,19.4,Upi,2024-05-18,13909.42,May,5,46-60
+1140,Customer_139,44.0,Pune,Furniture,4.0,4229.98,12.7,Net Banking,2024-05-19,14771.09,May,5,31-45
+1141,Customer_140,42.0,Bangalore,Books,2.0,3760.6,4.0,Upi,2024-05-20,7220.35,May,5,31-45
+1142,Customer_141,32.0,Mumbai,Clothing,4.0,200.84,27.0,Cash,2024-05-21,586.45,May,5,31-45
+1143,Customer_142,32.0,Delhi,Furniture,3.0,4342.71,20.7,Upi,2024-05-22,10331.31,May,5,31-45
+1144,Customer_143,43.0,Mumbai,Clothing,1.0,1803.03,20.5,Cash,2024-05-23,1433.41,May,5,31-45
+1145,Customer_144,59.0,Mumbai,Furniture,8.0,2015.96,24.7,Net Banking,2024-05-24,12144.14,May,5,46-60
+1146,Customer_145,30.0,Pune,Books,5.0,569.1,0.0,Net Banking,2024-05-25,2845.5,May,5,18-30
+1147,Customer_146,49.0,Hyderabad,Groceries,4.0,3700.16,24.5,Cash,2024-05-26,11174.48,May,5,46-60
+1148,Customer_147,56.0,Hyderabad,Furniture,8.0,952.31,14.9,Net Banking,2024-05-27,6483.33,May,5,46-60
+1149,Customer_148,42.0,Delhi,Electronics,7.0,2841.63,2.0,Upi,2024-05-28,19493.58,May,5,31-45
+1150,Customer_149,21.0,Pune,Electronics,2.0,4211.51,12.2,Net Banking,2024-05-29,7395.41,May,5,18-30
+1151,Customer_150,47.0,Hyderabad,Groceries,5.0,491.56,14.9,Card,2024-05-30,2091.59,May,5,46-60
+1152,Customer_151,42.0,Bangalore,Furniture,4.0,2699.91,21.6,Net Banking,2024-05-31,8466.92,May,5,31-45
+1153,Customer_152,40.0,Hyderabad,Electronics,8.0,1204.42,3.2,Card,2024-06-01,9327.03,June,6,31-45
+1154,Customer_153,56.0,Bangalore,Electronics,2.0,1747.49,4.2,Upi,2024-06-02,3348.19,June,6,46-60
+1155,Customer_154,62.0,Delhi,Furniture,3.0,2396.15,7.9,Net Banking,2024-06-03,6620.56,June,6,60+
+1156,Customer_155,32.0,Unknown,Clothing,1.0,1807.77,8.0,Net Banking,2024-06-04,1663.15,June,6,31-45
+1157,Customer_156,60.0,Mumbai,Furniture,1.0,3261.67,22.0,Net Banking,2024-06-05,2544.1,June,6,46-60
+1158,Customer_157,46.0,Hyderabad,Clothing,3.0,2423.93,7.5,Upi,2024-06-06,6726.41,June,6,46-60
+1159,Customer_158,53.0,Bangalore,Groceries,5.0,2941.79,19.0,Upi,2024-06-07,11914.25,June,6,46-60
+1160,Customer_159,30.0,Chennai,Books,3.0,3697.27,14.8,Card,2024-06-08,9450.22,June,6,18-30
+1161,Customer_160,49.0,Kolkata,Groceries,1.0,2810.82,17.2,Cash,2024-06-09,2327.36,June,6,46-60
+1162,Customer_161,24.0,Chennai,Books,1.0,2953.35,25.1,Upi,2024-06-10,2212.06,June,6,18-30
+1163,Customer_162,39.0,Kolkata,Electronics,8.0,2844.07,12.1,Net Banking,2024-06-11,19999.5,June,6,31-45
+1164,Customer_163,45.0,Chennai,Electronics,2.0,1924.92,23.1,Card,2024-06-12,2960.53,June,6,31-45
+1165,Customer_164,19.0,Mumbai,Electronics,3.0,1720.36,0.0,Net Banking,2024-06-13,5161.08,June,6,18-30
+1166,Customer_165,59.0,Pune,Clothing,2.0,4503.25,10.6,Net Banking,2024-06-14,8051.81,June,6,46-60
+1167,Customer_166,62.0,Mumbai,Books,3.0,3057.4,28.8,Upi,2024-06-15,6530.61,June,6,60+
+1168,Customer_167,23.0,Kolkata,Electronics,7.0,1259.55,0.0,Cash,2024-06-16,8816.85,June,6,18-30
+1169,Customer_168,45.0,Pune,Furniture,1.0,2516.33,2.7,Net Banking,2024-06-17,2448.39,June,6,31-45
+1170,Customer_169,45.0,Bangalore,Books,8.0,1685.22,23.1,Upi,2024-06-18,10367.47,June,6,31-45
+1171,Customer_170,61.0,Hyderabad,Books,2.0,4671.77,2.0,Card,2024-06-19,9156.67,June,6,60+
+1172,Customer_171,61.0,Chennai,Clothing,3.0,87.3,25.1,Net Banking,2024-06-20,196.16,June,6,60+
+1173,Customer_172,37.0,Bangalore,Groceries,9.0,1165.4,13.1,Card,2024-06-21,9114.59,June,6,31-45
+1174,Customer_173,47.0,Bangalore,Clothing,7.0,1858.52,27.5,Upi,2024-06-22,9431.99,June,6,46-60
+1175,Customer_174,28.0,Hyderabad,Electronics,4.0,2464.66,21.6,Upi,2024-06-23,7729.17,June,6,18-30
+1176,Customer_175,45.0,Bangalore,Furniture,5.0,4261.55,0.0,Upi,2024-06-24,21307.75,June,6,31-45
+1177,Customer_176,42.0,Hyderabad,Furniture,2.0,485.04,28.5,Upi,2024-06-25,693.61,June,6,31-45
+1178,Customer_177,56.0,Delhi,Electronics,8.0,4039.03,11.9,Upi,2024-06-26,28467.08,June,6,46-60
+1179,Customer_178,50.0,Hyderabad,Furniture,4.0,325.48,28.6,Cash,2024-06-27,929.57,June,6,46-60
+1180,Customer_179,42.0,Kolkata,Clothing,9.0,4219.45,4.1,Card,2024-06-28,36418.07,June,6,31-45
+1181,Customer_180,44.0,Chennai,Clothing,5.0,305.6,14.5,Cash,2024-06-29,1306.44,June,6,31-45
+1182,Customer_181,30.0,Pune,Electronics,9.0,140.3,8.1,Card,2024-06-30,1160.42,June,6,18-30
+1183,Customer_182,58.0,Pune,Furniture,4.0,3499.96,16.2,Net Banking,2024-07-01,11731.87,July,7,46-60
+1184,Customer_183,20.0,Chennai,Books,5.0,4986.41,4.9,Net Banking,2024-07-02,23710.38,July,7,18-30
+1185,Customer_184,56.0,Pune,Groceries,9.0,4488.22,25.2,Card,2024-07-03,30214.7,July,7,46-60
+1186,Customer_185,23.0,Hyderabad,Books,8.0,2901.19,0.0,Net Banking,2024-07-04,23209.52,July,7,18-30
+1187,Customer_186,25.0,Kolkata,Clothing,3.0,4591.11,28.7,Net Banking,2024-07-05,9820.38,July,7,18-30
+1188,Customer_187,44.0,Delhi,Clothing,1.0,76.24,4.6,Net Banking,2024-07-06,72.73,July,7,31-45
+1189,Customer_188,26.0,Kolkata,Clothing,3.0,4876.58,18.7,Cash,2024-07-07,11893.98,July,7,18-30
+1190,Customer_189,54.0,Pune,Clothing,4.0,2479.21,14.2,Cash,2024-07-08,8508.65,July,7,46-60
+1191,Customer_190,50.0,Delhi,Groceries,2.0,3628.34,10.3,Upi,2024-07-09,6509.24,July,7,46-60
+1192,Customer_191,59.0,Chennai,Electronics,1.0,4113.26,10.5,Card,2024-07-10,3681.37,July,7,46-60
+1193,Customer_192,61.0,Delhi,Clothing,7.0,3606.36,12.4,Net Banking,2024-07-11,22114.2,July,7,60+
+1194,Customer_193,41.0,Bangalore,Furniture,8.0,2698.43,21.1,Card,2024-07-12,17032.49,July,7,31-45
+1195,Customer_194,32.0,Mumbai,Groceries,7.0,2409.27,0.0,Upi,2024-07-13,16864.89,July,7,31-45
+1196,Customer_195,49.0,Bangalore,Clothing,5.0,4200.98,13.8,Upi,2024-07-14,18106.22,July,7,46-60
+1197,Customer_196,49.0,Chennai,Furniture,1.0,1065.13,2.3,Net Banking,2024-07-15,1040.63,July,7,46-60
+1198,Customer_197,41.0,Pune,Clothing,7.0,4841.57,2.3,Upi,2024-07-16,33111.5,July,7,31-45
+1199,Customer_198,58.0,Pune,Electronics,7.0,3569.21,0.1,Net Banking,2024-07-17,24959.49,July,7,46-60
+1200,Customer_199,29.0,Delhi,Groceries,9.0,1037.56,29.0,Upi,2024-07-18,6630.01,July,7,18-30
+1201,Customer_200,56.0,Hyderabad,Electronics,3.0,3694.42,0.2,Upi,2024-07-19,11061.09,July,7,46-60
+1202,Customer_201,19.0,Kolkata,Groceries,9.0,2672.71,0.0,Net Banking,2024-07-20,24054.39,July,7,18-30
+1203,Customer_202,20.0,Mumbai,Clothing,1.0,3550.79,9.4,Upi,2024-07-21,3217.02,July,7,18-30
+1204,Customer_203,54.0,Hyderabad,Clothing,1.0,3850.51,24.2,Upi,2024-07-22,2918.69,July,7,46-60
+1205,Customer_204,34.0,Chennai,Groceries,4.0,482.09,28.9,Upi,2024-07-23,1371.06,July,7,31-45
+1206,Customer_205,19.0,Kolkata,Furniture,9.0,2555.21,23.7,Card,2024-07-24,17546.63,July,7,18-30
+1207,Customer_206,19.0,Pune,Furniture,6.0,4663.47,20.7,Cash,2024-07-25,22188.79,July,7,18-30
+1208,Customer_207,45.0,Delhi,Clothing,3.0,1637.18,15.6,Card,2024-07-26,4145.34,July,7,31-45
+1209,Customer_208,40.0,Kolkata,Clothing,1.0,2989.72,2.6,Upi,2024-07-27,2911.99,July,7,31-45
+1210,Customer_209,54.0,Pune,Electronics,4.0,1877.69,28.7,Cash,2024-07-28,5355.17,July,7,46-60
+1211,Customer_210,49.0,Hyderabad,Clothing,9.0,2298.63,22.8,Card,2024-07-29,15970.88,July,7,46-60
+1212,Customer_211,50.0,Unknown,Groceries,3.0,2765.59,19.2,Card,2024-07-30,6703.79,July,7,46-60
+1213,Customer_212,18.0,Mumbai,Furniture,9.0,2767.16,22.8,Card,2024-07-31,19226.23,July,7,
+1214,Customer_213,36.0,Mumbai,Furniture,7.0,1048.57,21.7,Net Banking,2024-08-01,5747.21,August,8,31-45
+1215,Customer_214,19.0,Delhi,Electronics,4.0,3438.63,0.0,Upi,2024-08-02,13754.52,August,8,18-30
+1216,Customer_215,61.0,Unknown,Furniture,3.0,484.95,29.4,Upi,2024-08-03,1027.12,August,8,60+
+1217,Customer_216,43.0,Mumbai,Furniture,5.0,737.18,27.1,Cash,2024-08-04,2687.02,August,8,31-45
+1218,Customer_217,49.0,Hyderabad,Books,5.0,63.42,19.4,Card,2024-08-05,255.58,August,8,46-60
+1219,Customer_218,23.0,Kolkata,Groceries,3.0,627.65,20.8,Upi,2024-08-06,1491.3,August,8,18-30
+1220,Customer_219,49.0,Hyderabad,Books,9.0,2392.17,1.5,Card,2024-08-07,21206.59,August,8,46-60
+1221,Customer_220,21.0,Chennai,Furniture,4.0,3050.2,20.1,Upi,2024-08-08,9748.44,August,8,18-30
+1222,Customer_221,28.0,Hyderabad,Electronics,5.0,3981.73,1.3,Card,2024-08-09,19649.84,August,8,18-30
+1223,Customer_222,42.0,Delhi,Electronics,4.0,578.16,17.6,Upi,2024-08-10,1905.62,August,8,31-45
+1224,Customer_223,55.0,Bangalore,Furniture,5.0,4261.1,30.0,Cash,2024-08-11,14913.85,August,8,46-60
+1225,Customer_224,41.0,Chennai,Clothing,7.0,3742.57,16.7,Card,2024-08-12,21822.93,August,8,31-45
+1226,Customer_225,22.0,Chennai,Books,9.0,2072.17,14.2,Upi,2024-08-13,16001.3,August,8,18-30
+1227,Customer_226,51.0,Delhi,Furniture,7.0,4668.04,9.4,Cash,2024-08-14,29604.71,August,8,46-60
+1228,Customer_227,23.0,Kolkata,Electronics,5.0,4955.1,3.6,Cash,2024-08-15,23883.58,August,8,18-30
+1229,Customer_228,39.0,Kolkata,Electronics,7.0,1064.76,21.9,Upi,2024-08-16,5821.04,August,8,31-45
+1230,Customer_229,28.0,Delhi,Books,5.0,1927.18,5.8,Card,2024-08-17,9077.02,August,8,18-30
+1231,Customer_230,33.0,Unknown,Groceries,3.0,4635.92,3.5,Net Banking,2024-08-18,13420.99,August,8,31-45
+1232,Customer_231,50.0,Chennai,Furniture,7.0,3621.9,12.7,Cash,2024-08-19,22133.43,August,8,46-60
+1233,Customer_232,26.0,Mumbai,Furniture,2.0,288.07,23.9,Cash,2024-08-20,438.44,August,8,18-30
+1234,Customer_233,23.0,Hyderabad,Groceries,9.0,3918.5,22.4,Upi,2024-08-21,27366.8,August,8,18-30
+1235,Customer_234,33.0,Chennai,Books,1.0,4148.31,1.6,Net Banking,2024-08-22,4081.94,August,8,31-45
+1236,Customer_235,46.0,Chennai,Books,6.0,3764.98,13.7,Net Banking,2024-08-23,19495.07,August,8,46-60
+1237,Customer_236,20.0,Pune,Electronics,7.0,4007.71,15.7,Net Banking,2024-08-24,23649.5,August,8,18-30
+1238,Customer_237,37.0,Bangalore,Groceries,8.0,4134.41,19.3,Upi,2024-08-25,26691.75,August,8,31-45
+1239,Customer_238,53.0,Kolkata,Books,9.0,972.7,19.5,Card,2024-08-26,7047.21,August,8,46-60
+1240,Customer_239,36.0,Chennai,Clothing,2.0,1216.67,10.9,Cash,2024-08-27,2168.11,August,8,31-45
+1241,Customer_240,43.0,Kolkata,Furniture,2.0,3187.1,16.8,Upi,2024-08-28,5303.33,August,8,31-45
+1242,Customer_241,20.0,Hyderabad,Electronics,5.0,4543.94,14.4,Net Banking,2024-08-29,19448.06,August,8,18-30
+1243,Customer_242,36.0,Kolkata,Groceries,5.0,1615.17,26.5,Cash,2024-08-30,5935.75,August,8,31-45
+1244,Customer_243,37.0,Mumbai,Electronics,6.0,2962.12,15.9,Cash,2024-08-31,14946.86,August,8,31-45
+1245,Customer_244,49.0,Mumbai,Books,3.0,3430.76,13.2,Net Banking,2024-09-01,8933.7,September,9,46-60
+1246,Customer_245,24.0,Pune,Books,8.0,2287.15,12.1,Net Banking,2024-09-02,16083.24,September,9,18-30
+1247,Customer_246,58.0,Bangalore,Clothing,1.0,3583.22,17.2,Cash,2024-09-03,2966.91,September,9,46-60
+1248,Customer_247,50.0,Hyderabad,Furniture,6.0,4503.35,24.1,Cash,2024-09-04,20508.26,September,9,46-60
+1249,Customer_248,57.0,Mumbai,Groceries,4.0,3139.3,16.2,Card,2024-09-05,10522.93,September,9,46-60
+1250,Customer_249,56.0,Delhi,Electronics,1.0,2721.92,19.8,Card,2024-09-06,2182.98,September,9,46-60
+1251,Customer_250,35.0,Hyderabad,Furniture,7.0,2221.79,0.0,Upi,2024-09-07,15552.53,September,9,31-45
+1252,Customer_251,57.0,Kolkata,Books,9.0,2908.56,15.6,Cash,2024-09-08,22093.42,September,9,46-60
+1253,Customer_252,18.0,Hyderabad,Furniture,4.0,1809.04,12.8,Card,2024-09-09,6309.93,September,9,
+1254,Customer_253,28.0,Bangalore,Electronics,4.0,1987.84,26.3,Cash,2024-09-10,5860.15,September,9,18-30
+1255,Customer_254,45.0,Mumbai,Furniture,6.0,2682.69,12.5,Net Banking,2024-09-11,14084.12,September,9,31-45
+1256,Customer_255,42.0,Unknown,Books,3.0,379.76,13.9,Card,2024-09-12,980.92,September,9,31-45
+1257,Customer_256,40.0,Kolkata,Furniture,6.0,1183.68,29.7,Net Banking,2024-09-13,4992.76,September,9,31-45
+1258,Customer_257,48.0,Pune,Groceries,7.0,2737.1,0.0,Net Banking,2024-09-14,19159.7,September,9,46-60
+1259,Customer_258,47.0,Pune,Furniture,3.0,2186.06,5.6,Net Banking,2024-09-15,6190.92,September,9,46-60
+1260,Customer_259,59.0,Mumbai,Groceries,7.0,1697.44,11.5,Upi,2024-09-16,10515.64,September,9,46-60
+1261,Customer_260,52.0,Pune,Furniture,5.0,3666.22,28.0,Net Banking,2024-09-17,13198.39,September,9,46-60
+1262,Customer_261,24.0,Delhi,Books,2.0,3483.9,2.1,Upi,2024-09-18,6821.48,September,9,18-30
+1263,Customer_262,33.0,Bangalore,Clothing,4.0,875.32,0.3,Cash,2024-09-19,3490.78,September,9,31-45
+1264,Customer_263,43.0,Pune,Clothing,8.0,4399.21,1.6,Cash,2024-09-20,34630.58,September,9,31-45
+1265,Customer_264,19.0,Unknown,Groceries,9.0,2502.35,2.7,Card,2024-09-21,21913.08,September,9,18-30
+1266,Customer_265,42.0,Delhi,Groceries,7.0,3720.23,1.1,Card,2024-09-22,25755.15,September,9,31-45
+1267,Customer_266,29.0,Bangalore,Clothing,1.0,2887.1,14.4,Upi,2024-09-23,2471.36,September,9,18-30
+1268,Customer_267,22.0,Hyderabad,Books,5.0,4988.58,17.4,Cash,2024-09-24,20602.84,September,9,18-30
+1269,Customer_268,54.0,Bangalore,Books,9.0,3774.4,8.2,Card,2024-09-25,31184.09,September,9,46-60
+1270,Customer_269,49.0,Unknown,Furniture,1.0,3549.55,11.9,Card,2024-09-26,3127.15,September,9,46-60
+1271,Customer_270,26.0,Mumbai,Groceries,9.0,3903.93,2.8,Card,2024-09-27,34151.58,September,9,18-30
+1272,Customer_271,58.0,Mumbai,Books,8.0,758.48,10.1,Cash,2024-09-28,5454.99,September,9,46-60
+1273,Customer_272,52.0,Chennai,Electronics,5.0,1062.5,15.7,Card,2024-09-29,4478.44,September,9,46-60
+1274,Customer_273,36.0,Delhi,Furniture,6.0,3584.62,22.0,Cash,2024-09-30,16776.02,September,9,31-45
+1275,Customer_274,33.0,Unknown,Furniture,5.0,2495.21,0.1,Net Banking,2024-10-01,12463.57,October,10,31-45
+1276,Customer_275,20.0,Hyderabad,Clothing,5.0,3785.44,14.0,Net Banking,2024-10-02,16277.39,October,10,18-30
+1277,Customer_276,37.0,Hyderabad,Groceries,5.0,559.43,8.9,Net Banking,2024-10-03,2548.2,October,10,31-45
+1278,Customer_277,41.0,Mumbai,Books,6.0,2705.58,25.6,Upi,2024-10-04,12077.71,October,10,31-45
+1279,Customer_278,50.0,Hyderabad,Books,5.0,1925.17,21.5,Cash,2024-10-05,7556.29,October,10,46-60
+1280,Customer_279,41.0,Mumbai,Furniture,5.0,2312.15,17.7,Card,2024-10-06,9514.5,October,10,31-45
+1281,Customer_280,28.0,Chennai,Groceries,4.0,3039.59,8.3,Upi,2024-10-07,11149.22,October,10,18-30
+1282,Customer_281,42.0,Chennai,Groceries,3.0,2536.33,27.3,Upi,2024-10-08,5531.74,October,10,31-45
+1283,Customer_282,53.0,Pune,Groceries,3.0,2722.31,1.4,Net Banking,2024-10-09,8052.59,October,10,46-60
+1284,Customer_283,55.0,Pune,Clothing,4.0,2457.47,3.3,Cash,2024-10-10,9505.49,October,10,46-60
+1285,Customer_284,57.0,Unknown,Books,9.0,2074.33,11.7,Card,2024-10-11,16484.7,October,10,46-60
+1286,Customer_285,37.0,Mumbai,Groceries,2.0,3870.82,3.7,Upi,2024-10-12,7455.2,October,10,31-45
+1287,Customer_286,52.0,Chennai,Clothing,9.0,110.41,28.7,Card,2024-10-13,708.5,October,10,46-60
+1288,Customer_287,42.0,Chennai,Electronics,1.0,3012.29,23.9,Net Banking,2024-10-14,2292.35,October,10,31-45
+1289,Customer_288,52.0,Kolkata,Furniture,1.0,2849.27,7.8,Cash,2024-10-15,2627.03,October,10,46-60
+1290,Customer_289,42.0,Delhi,Books,5.0,3595.09,17.7,Card,2024-10-16,14793.8,October,10,31-45
+1291,Customer_290,46.0,Chennai,Books,6.0,3015.2,29.5,Card,2024-10-17,12754.3,October,10,46-60
+1292,Customer_291,35.0,Hyderabad,Furniture,6.0,4142.65,26.5,Upi,2024-10-18,18269.09,October,10,31-45
+1293,Customer_292,42.0,Mumbai,Electronics,3.0,4797.42,18.0,Card,2024-10-19,11801.65,October,10,31-45
+1294,Customer_293,35.0,Delhi,Clothing,7.0,1745.5,27.1,Cash,2024-10-20,8907.29,October,10,31-45
+1295,Customer_294,19.0,Pune,Furniture,9.0,1175.39,29.7,Cash,2024-10-21,7436.69,October,10,18-30
+1296,Customer_295,52.0,Bangalore,Clothing,8.0,2146.8,22.3,Card,2024-10-22,13344.51,October,10,46-60
+1297,Customer_296,33.0,Mumbai,Clothing,6.0,1475.25,1.9,Upi,2024-10-23,8683.32,October,10,31-45
+1298,Customer_297,58.0,Hyderabad,Clothing,8.0,3094.0,12.0,Upi,2024-10-24,21781.76,October,10,46-60
+1299,Customer_298,53.0,Mumbai,Electronics,5.0,4563.67,25.1,Net Banking,2024-10-25,17090.94,October,10,46-60
+1300,Customer_299,50.0,Pune,Electronics,8.0,738.63,6.9,Cash,2024-10-26,5501.32,October,10,46-60
